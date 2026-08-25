@@ -1,4 +1,5 @@
-## Hi there 👋
+## hola soy fabian, hago paginas wed, asistentes con IA y mas, hago aprendiendo haciendo prueba y error dejando todos los codigos limpios y perfectos
+soy un preuniversitario saliendo de mi ultimo año de colegio y me estoy enfocando demasiado en el mundo de la ingeneria y tecnologia
 
 <!--
 **fabiancurvelo9/fabiancurvelo9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
